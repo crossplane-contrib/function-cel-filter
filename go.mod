@@ -3,7 +3,7 @@ module github.com/crossplane-contrib/function-cel-filter
 go 1.26.11
 
 require (
-	cel.dev/cel-go v0.33.4
+	cel.dev/cel-go v0.33.5
 	github.com/alecthomas/kong v1.17.0
 	github.com/crossplane/crossplane-runtime/v2 v2.5.0
 	github.com/crossplane/function-sdk-go v0.7.1
